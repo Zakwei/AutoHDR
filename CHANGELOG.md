@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.2] - 2026-11-29
+
+### Changed
+- `AutoHDR.exe` i instalator `.msi` podpisane cyfrowo certyfikatem firmy DDnet Dawid Wasiczek (Azure Artifact Signing); podpis w workflow wydania.
+
 ## [1.1.1] - 2026-09-10
 
 ### Fixed
